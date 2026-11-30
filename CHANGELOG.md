@@ -6,6 +6,13 @@ and a patch version for a fix.
 
 ## [Unreleased]
 
+### Changed
+
+- Technology readiness level 4 for the Octet String Service: hardware test of the reference system spfi_compress on
+  the AMD VCK190 evaluation kit against a commercial SpaceFibre interface, 23 of 23 test cases passed, timing met.
+  The Packet Service and the packetizer stay at TRL 3. README badge and status, and the section Technology readiness
+  of the roadmap with the scope, what TRL 4 does not cover and the next steps.
+
 ## [0.2.1] - 2026-11-18
 
 Patch release on Open Logic 4.8.0-ft.2 (1f4a6c3), based on Open Logic 4.8.0. No port, generic, stream format,
