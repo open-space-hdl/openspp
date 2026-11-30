@@ -1,6 +1,6 @@
 # OpenSPP
 
-[![TRL 3](docs/img/trl-3.svg)](https://openspacehdl.org/trl/)
+[![TRL 4](docs/img/trl-4.svg)](https://openspacehdl.org/trl/)
 
 OpenSPP is an open implementation of the CCSDS Space Packet Protocol (CCSDS 133.0-B-2) that is based on the Open
 Logic VHDL Library. It provides the Packet Service and the Octet String Service on a configurable number of user
@@ -15,8 +15,12 @@ Flags mark the segments, with an optional Packet Secondary Header and an optiona
 
 ## Status
 
-**Technology readiness level: TRL 3** (fully verified by simulation). The core has not been tested on hardware yet
-and has no flight heritage; see [what the levels mean](https://openspacehdl.org/trl/) and the next steps in the
+**Technology readiness level: TRL 4** (tested on hardware in the laboratory) for the Octet String Service, in the
+Open Space HDL reference system spfi_compress on the AMD VCK190 evaluation kit: CPTP encapsulation, Space Packets sent
+and received on every port with one destination, the APID tables, sequence counts and continuity checks, discards of
+malformed packets and the data path reset, against a commercial SpaceFibre interface. The Packet Service and the
+packetizer were not exercised on hardware and are verified by simulation (TRL 3). The core has no flight heritage;
+see [what the levels mean](https://openspacehdl.org/trl/), and the evidence, the scope and the next steps in the
 [roadmap](docs/roadmap.md#technology-readiness).
 
 The core is complete and verified in simulation (GHDL and QuestaSim, 93 test cases at unit and core level in 668 test
@@ -29,7 +33,7 @@ link faults, malformed packets and double bit errors are detected and reported w
 [user guide](docs/user_guide.md) contains the conformance statement with the PICS proforma of CCSDS 133.0-B-2 Annex A.
 The packetizer is verified in the same way (13 test cases in 24 configurations, the bounds of its generics and an
 integration test with the core).
-Synthesis results on a target device and a hardware test as part of a reference system of the family are open; see
+The configuration of the reference system met timing on the AMD Versal AI Core XCVC1902 at 150 MHz; see
 [docs/roadmap.md](docs/roadmap.md).
 
 ## Documentation
