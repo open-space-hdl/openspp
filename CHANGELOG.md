@@ -7,7 +7,7 @@ minor version a feature and a patch version a fix.
 
 ## [Unreleased]
 
-## [1.0.0] - 2026-11-30
+## [1.0.0] - 2026-12-01
 
 First release at TRL 4: the Octet String Service was tested on hardware in the laboratory, in the reference system
 spfi_compress; the Packet Service and the packetizer stay at TRL 3. The HDL, the testbenches, the ports, generics,
