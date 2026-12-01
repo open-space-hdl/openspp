@@ -17,7 +17,8 @@ XCVC1902), 2026-11-25, with OpenSPP 0.2.1: 23 of 23 test cases passed against a 
 which sent and received every Space Packet of the run; the device image met every timing constraint (worst negative
 slack 0.529 ns at the system clock of 150 MHz, which clocks the core). In the system, `spp_core` uses 18346 LUTs,
 6163 flip-flops, 12 RAMB36 and 2 RAMB18 tiles. The system's hardware test plan and report are the evidence; they
-state which requirements of the core each test case exercised.
+state which requirements of the core each test case exercised. Version 1.0.0 has the HDL of 0.2.1 unchanged (sources,
+testbenches and Open Logic pin), so the evidence applies to it.
 
 ### Scope of TRL 4
 
