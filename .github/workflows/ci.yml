@@ -27,7 +27,7 @@ jobs:
       - name: Set up GHDL
         uses: ghdl/setup-ghdl@v1
         with:
-          version: latest
+          version: v6.0.0
           backend: mcode
       - name: Run regression
         run: python run.py -p 4 --xunit-xml results.xml
